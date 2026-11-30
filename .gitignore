@@ -1,0 +1,33 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android Studio / IntelliJ local state
+.idea/
+*.iml
+.DS_Store
+
+# Local secrets and signing keys
+.env
+.env.*
+!.env.example
+secrets.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Generated packages and reports
+*.apk
+*.aab
+*.ap_
+*.hprof
+
+# Reference screenshots supplied during development (not app resources)
+/0c77c311ebe2460ca88bc48160aa7a93.png
+/5e4a93ca264840f08d2bd344f8b47fe5.png
